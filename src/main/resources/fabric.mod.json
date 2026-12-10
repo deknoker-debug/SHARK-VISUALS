@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "sharkvisuals",
+  "version": "${version}",
+  "name": "SHARK VISUALS",
+  "description": "A clean visual client for Minecraft.",
+  "authors": ["SharkVisuals"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.sharkvisuals.SharkVisualsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
