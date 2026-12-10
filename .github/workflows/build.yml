@@ -1,0 +1,6 @@
+      - name: Upload mod JAR
+        uses: actions/upload-artifact@v4
+        with:
+          name: shark-visuals
+          path: build/libs/*.jar
+          
